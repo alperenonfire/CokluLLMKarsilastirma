@@ -2,7 +2,7 @@
 
 Tek bir soruyu **Google Gemini**, **OpenAI GPT-OSS (Groq)** ve **Alibaba Qwen (Groq)** modellerine aynı anda (paralel) gönderen, yanıt sürelerini ölçen ve üç cevabı çapraz karşılaştırarak ortak bir özet çıkaran masaüstü uygulaması.
 
-(<img width="1258" height="633" alt="image" src="https://github.com/user-attachments/assets/c2cd49c8-d5f0-42f4-8fb4-4299f308f4e7" />)
+<img width="1258" height="633" alt="image" src="https://github.com/user-attachments/assets/c2cd49c8-d5f0-42f4-8fb4-4299f308f4e7" />
 
 ## Özellikler
 - **Paralel Sorgulama:** `async/await` ve `Task.WhenAll` ile 3 farklı LLM sağlayıcısından eşzamanlı yanıt alma.
